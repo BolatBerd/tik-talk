@@ -14,10 +14,12 @@
           "skipTests": true
         },
         "@schematics/angular:service": {
-          "type": "service"
+          "type": "service",
+          "skipTests": true
         },
         "@schematics/angular:module": {
-          "type": "module"
+          "type": "module",
+          "skipTests": true
         },
         "@schematics/angular:interface": {
           "type": "interface"

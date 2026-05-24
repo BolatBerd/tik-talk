@@ -1,9 +1,26 @@
-<div class="profile-card">
-  <div class="avata-name">
-    <img src="" alt="avatar" class="profile-card__avatar">
-    <div class="profile-card__name">
-      <strong>Райн Готлинг</strong>
-      <span>rayn</span>
+@if (profile) {
+  <div class="profile-card">
+    <div class="avatar-name">
+      <img
+        [src]="profile.avatarUrl"
+        [alt]="profile.lastName"
+        class="profile-card__avatar"
+      >
+      <div class="profile-card__name">
+        <strong class="h6">{{ profile.firstName }} {{ profile.lastName }}</strong>
+        <span class="subtitle">{{ profile.username }}</span>
+      </div>
+    </div>
+    <div class="profile-card__discription">{{ profile.description }}</div>
+
+    <div class="profile-card__tags">
+      @for (skil of profile.stack; track skil) {
+        <div class="skill-tag">{{ skil }}</div>
+      }
+    </div>
+
+    <div class="prifile-card__action-btns">
+      <button class="btn">Подписаться</button>
     </div>
   </div>
-</div>
+}

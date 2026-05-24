@@ -8,9 +8,22 @@
   "projects": {
     "tik-talk": {
       "projectType": "application",
-      "schematics": {
+     "schematics": {
         "@schematics/angular:component": {
-          "style": "scss"
+          "type": "component",
+          "skipTests": true
+        },
+        "@schematics/angular:service": {
+          "type": "service"
+        },
+        "@schematics/angular:module": {
+          "type": "module"
+        },
+        "@schematics/angular:interface": {
+          "type": "interface"
+        },
+        "@schematics/angular:enum": {
+          "type": "enum"
         }
       },
       "root": "",
